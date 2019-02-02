@@ -26,8 +26,6 @@ macPinger by default allows you to ping Google, GitHub and Apple and will show i
 
 <img align="center" width="223" height="269" src="https://cl.ly/1cefc5ec7697/Screenshot%202019-02-02%20at%2017.25.06.png">
 
-
 In the preferences window you can change the address which to ping and also the name of the server
-
 
 <img align="center" width="240" height="135" src="https://cl.ly/3cec271fec0a/Screenshot%202019-02-02%20at%2017.21.31.png">
