@@ -21,7 +21,7 @@ Then build the project normally on your Mac from Xcode
 as the Xcode _project_ doesn't include the pods but the _workspace_ does**
 
 ## Functionality
-### Main windows
+### Main window
 <img align="right" width="223" height="269" src="https://cl.ly/1cefc5ec7697/Screenshot%202019-02-02%20at%2017.25.06.png">macPinger by default allows you to ping Google, GitHub and Apple and will show if the corresponding server is online
 
 ### Preferences
