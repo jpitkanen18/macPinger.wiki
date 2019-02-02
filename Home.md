@@ -23,7 +23,7 @@ as the Xcode _project_ doesn't include the pods but the _workspace_ does**
 ## Functionality
 
 macPinger by default allows you to ping Google, GitHub and Apple and will show if the corresponding server is online
-![AppUI](https://cl.ly/eec0e62fa3d5/Screenshot%202019-02-02%20at%2017.24.05.png)
+![AppUI](https://cl.ly/1cefc5ec7697/Screenshot%202019-02-02%20at%2017.25.06.png) | width 100
 
 In the preferences window you can change the address which to ping and also the name of the server
 
