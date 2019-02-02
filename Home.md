@@ -1,4 +1,4 @@
-### Welcome to the macPinger wiki!
+# Welcome to the macPinger wiki!
 
 Here you'll find the instructions on how to use macPinger and such
 
