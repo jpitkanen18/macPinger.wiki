@@ -6,8 +6,9 @@ macPinger, as the name implies, is only available on macOS
 
 **macPinger will NOT work or build on any other platform**
 
-## Installation
+## Building
 
+_Note: I'm trying to release a prebuilt app package but as of now I haven't been able to due to me not being enrolled in the Apple Developer Program_
 
 Clone the project to your computer:
 ```
