@@ -1,13 +1,19 @@
 # Welcome to the macPinger wiki!
 
-Here you'll find the instructions on how to use macPinger and such
+Here you'll find the instructions on how to use macPinger and and information about the development
 
+macPinger, as the name implies, is only available on macOS
+
+**macPinger will NOT work or build on any other platform**
 
 ## Installation
 
-Clone the project to your desktop:
+
+Clone the project to your computer:
 ```
 git clone https://github.com/jpitkanen18/macPinger
 ```
 **Remember to open the _macPinger1.1.xcworkspace_ not the _macPinger.xcodeproj_ 
 as the Xcode _project_ doesn't include the pods but the _workspace_ does**
+
+Then build the project normally on your Mac from Xcode
